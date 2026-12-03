@@ -10,8 +10,8 @@ Read the file whose description matches the task. Do not load everything.
 - [workflows/testing-discipline.md](knowledge/workflows/testing-discipline.md): use before pushing or opening a PR.
 
 ## Roles
-- [roles/architect.md](knowledge/roles/architect.md): architecture planning, complex debugging, technical decisions.
-- [roles/developer.md](knowledge/roles/developer.md): feature implementation, debugging, refactoring.
-- [roles/qa-tester.md](knowledge/roles/qa-tester.md): Playwright testing and regression verification.
-- [roles/reviewer.md](knowledge/roles/reviewer.md): critical code review and risk assessment.
-- [roles/linear-manager.md](knowledge/roles/linear-manager.md): Linear issue management and documentation.
+- [roles/architect.md](knowledge/roles/architect.md): design decisions, cross-module changes, high-risk trade-offs, hard bugs; returns a plan, read-only.
+- [roles/developer.md](knowledge/roles/developer.md): feature implementation, bug fixes, refactoring; default role for code changes.
+- [roles/qa-tester.md](knowledge/roles/qa-tester.md): Playwright verification, targeted end-to-end tests, UI failure investigation.
+- [roles/reviewer.md](knowledge/roles/reviewer.md): critical review of risky or security-sensitive changes; read-only.
+- [roles/linear-manager.md](knowledge/roles/linear-manager.md): routine Linear issue, status and label updates, progress summaries.
