@@ -35,6 +35,16 @@ def build_claude(out):
         if meta.get("readonly") == "true":
             fm.append("disallowedTools: Edit, Write, NotebookEdit")
         (plugin / "agents" / src.name).write_text("---\n" + "\n".join(fm) + "\n---\n\n" + body)
+    build_claude_skills(plugin)
+
+
+def build_claude_skills(plugin):
+    for src in sorted((ROOT / "knowledge/workflows").glob("*.md")):
+        meta, body = parse(src)
+        d = plugin / "skills" / src.stem
+        d.mkdir(parents=True)
+        (d / "SKILL.md").write_text(
+            f"---\nname: {src.stem}\ndescription: {meta['description']}\n---\n\n{body}")
 
 
 def main():
