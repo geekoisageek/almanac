@@ -1,0 +1,11 @@
+{
+  "name": "almanac",
+  "owner": { "name": "geekoisageek" },
+  "plugins": [
+    {
+      "name": "almanac",
+      "source": "./adapters/claude",
+      "description": "Shared, project-agnostic agent roles and workflows."
+    }
+  ]
+}
